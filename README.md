@@ -10,6 +10,14 @@
 
 A friendly, airy A4 CV for graduates and first-time job seekers in business, science and the arts. A three-line "What I bring" opener leads the page, followed by education, internships, projects, skills, extra-curriculars and awards, with room left to grow. Rounded sans type in navy with a light periwinkle accent, single column, no photo.
 
+## Who this is for
+
+A friendly, airy A4 CV for graduates and first-time job seekers in business, science and the arts.
+
+## Keywords
+
+Debut resume template, Debut resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
